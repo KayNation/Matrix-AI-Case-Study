@@ -32,3 +32,16 @@ The interface uses React and TypeScript. The private bridge and evidence store r
 Matrix AI is still in development. The public description documents the design and current local prototype, not a production launch or investment result. Signals are research inputs, not promises of profit. Real-account execution remains blocked. The AI-branded cover above is concept artwork, not a screenshot of live trading performance.
 
 The public case study omits account details, Telegram credentials, raw messages, trade journals, and the private execution and strategy code.
+
+## Research workflow
+
+The dashboard distinguishes market observation from virtual outcomes and demo practice. A reviewer can inspect the latest price data, see when a virtual observation lacks enough evidence, and review how it was classified before treating it as resolved.
+
+```mermaid
+flowchart LR
+    A[Observe market data] --> B[Track a virtual scenario]
+    B --> C[Review the evidence]
+    C --> D[Record a modeled outcome or leave it unresolved]
+```
+
+Recent prototype work added an observation view for tracking ongoing virtual scenarios. Verification covered the modeled outcome logic and its dashboard integration. The published material describes the workflow at a product level.
